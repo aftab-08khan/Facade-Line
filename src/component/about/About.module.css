@@ -1,0 +1,69 @@
+.AboutUs {
+  padding: 4% 4%;
+  background-color: #edf6f9;
+  width: 100%;
+  text-align: center;
+}
+.Heading {
+  font-weight: 600;
+  color: #142a27;
+  font-size: 42px;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 36px;
+  text-shadow: 0px 4px 3px rgba(0, 0, 0, 0.4), 0px 8px 13px rgba(0, 0, 0, 0.1),
+    0px 18px 23px rgba(0, 0, 0, 0.1);
+}
+.TextUrdu p {
+  letter-spacing: 0.8px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: system-ui;
+  text-align: left;
+  line-height: 1.8;
+  text-transform: capitalize;
+}
+.TextUrdu {
+  padding: 4%;
+  color: #edf6f9;
+  background-color: #142a27;
+  box-shadow: 0px 2px 8px 4px rgba(20, 42, 39, 0.2);
+  border-radius: 12px;
+  transition-timing-function: cubic-bezier(0.5, 3, 0, 0.5);
+  transition: all 0.4s;
+}
+.TextUrdu:hover {
+  transform: rotatex(10deg) rotateY(10deg);
+}
+.TextEng {
+  padding: 4%;
+  background-color: #edf6f9;
+  box-shadow: 0px 2px 8px 4px rgba(20, 42, 39, 0.2);
+  border-radius: 12px;
+  transition-timing-function: cubic-bezier(0.5, 3, 0, 0.5);
+  transition: all 0.4s;
+}
+.TextEng:hover {
+  transform: rotatex(10deg) rotateY(10deg);
+}
+.TextEng p {
+  text-align: left;
+  font-size: 14px;
+  padding-top: 12px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.AboutInfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 72px;
+}
+@media (max-width: 700px) {
+  .AboutInfo {
+    grid-template-columns: 1fr;
+    row-gap: 48px;
+  }
+  .AboutUs {
+    padding: 4% 6%;
+  }
+}

@@ -1,0 +1,122 @@
+/* AluminumPaints.module.css */
+
+.AluminumSection {
+  width: 100%;
+}
+
+.AluminumMain {
+  padding: 4% 6%;
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: #142a27;
+  color: #edf6f9;
+}
+
+.change {
+  color: rgb(206, 5, 5);
+  font-weight: bold;
+  text-shadow: -2px 0px 6px #edf6f970;
+}
+
+.HeadingSecondary {
+  font-weight: 400;
+  font-size: 36px;
+  letter-spacing: 1px;
+  text-align: justify;
+  margin-bottom: 24px;
+}
+
+.AluminumInfo {
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.8px;
+  text-align: justify;
+}
+
+.ServicesCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 36px;
+  padding: 4%;
+
+  margin-top: 16px;
+}
+
+.ServicesCard {
+  background-color: #edf6f9;
+  box-shadow: 0px 2px 8px 4px rgba(20, 42, 39, 0.2);
+  height: 200px;
+  width: calc(50% - 20px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  transition: all 0.4s;
+  transition-timing-function: cubic-bezier(0.5, 3, 0, 0.5);
+  border-radius: 6px;
+  background: linear-gradient(to top, #b8d2cf, #edf6f9);
+}
+
+.ServicesCard:hover {
+  transform: rotate(5deg);
+}
+
+.ServicesCard span {
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+
+.engtitle {
+  color: rgb(206, 5, 5);
+  font-weight: bold;
+}
+
+.urduTitle {
+  letter-spacing: 0.8px;
+  font-weight: bold;
+}
+
+@media (min-width: 768px) {
+  .AluminumMain {
+    grid-template-columns: 1fr 1fr;
+    /* padding-bottom: 4%; */
+  }
+
+  .HeadingSecondary {
+    font-size: 46px;
+    margin-bottom: 24px;
+  }
+
+  .AluminumInfo {
+    font-size: 16px;
+  }
+  .ServicesCards {
+    gap: 64px;
+  }
+  .ServicesCard {
+    width: calc(40% - 20px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ServicesCard {
+    width: calc(22% - 20px);
+  }
+}
+@media (max-width: 560px) {
+  .AluminumMain {
+    padding: 8% 6%;
+  }
+  .ServicesCards {
+    display: grid;
+    grid-template-columns: 1fr;
+    place-items: center;
+    row-gap: 42px;
+  }
+  .ServicesCard {
+    width: calc(80% - 20px);
+  }
+}

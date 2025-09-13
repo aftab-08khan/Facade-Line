@@ -1,0 +1,77 @@
+.ProjectsMain {
+  padding: 4% 6%;
+  background-color: #edf6f9;
+  width: 100%;
+  text-align: center;
+}
+.Heading {
+  font-weight: 600;
+  color: #142a27;
+  font-size: 42px;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-bottom: 36px;
+  text-shadow: 0px 4px 3px rgba(0, 0, 0, 0.4), 0px 8px 13px rgba(0, 0, 0, 0.1),
+    0px 18px 23px rgba(0, 0, 0, 0.1);
+}
+.Projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  column-gap: 48px;
+  row-gap: 24px;
+}
+.Project {
+  background-color: #142a27;
+  color: #edf6f9;
+  height: 400px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.Project:hover {
+  transform: scale(0.9, 0.9);
+}
+.ProjectImg {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.ProjectImg img {
+  width: 100%;
+  height: 82%;
+
+  object-fit: cover;
+}
+.ProjectName {
+  padding-top: 12px;
+}
+.ProjectName span {
+  font-size: 16px;
+  text-transform: capitalize;
+  font-weight: 600;
+  text-shadow: 0px 4px 3px rgba(0, 0, 0, 0.4), 0px 8px 13px rgba(0, 0, 0, 0.1),
+    0px 18px 23px rgba(0, 0, 0, 0.1);
+}
+@media screen and (max-width: 768px) {
+  .Projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ProjectName span {
+    padding: 0 8px;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .ProjectName span {
+    font-size: 16px;
+  }
+  .Projects {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

@@ -1,0 +1,118 @@
+.Footer {
+  padding: 4% 6%;
+  background-color: #142a27;
+  color: #edf6f9;
+}
+
+.FooterMain {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 72px;
+}
+.Flogo {
+  width: 150px;
+  height: 90px;
+  margin-left: -12px;
+}
+.info {
+  display: flex;
+  flex-direction: column;
+}
+.gap {
+  line-height: 1.4;
+}
+.Link {
+  text-decoration: none;
+  color: #edf6f9;
+  cursor: pointer;
+}
+.Lists {
+  font-size: 16px;
+  list-style: none;
+  text-transform: capitalize;
+}
+.Lists p {
+  margin-bottom: 12px;
+}
+.Lists p:hover {
+  color: #ce0505;
+  text-shadow: 0 0 5px #ce0505;
+  transition: all 0.3s ease-in;
+  font-weight: 500;
+}
+.list {
+  margin-bottom: 12px;
+}
+.rights {
+  font-size: 14px;
+}
+.list a:hover {
+  color: #ce0505;
+  text-shadow: 0 0 5px #ce0505;
+  transition: all 0.3s ease-in;
+  font-weight: 500;
+}
+.list a {
+  text-decoration: none;
+  color: #edf6f9;
+}
+.Heading {
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+  margin-bottom: 12px;
+}
+@media (max-width: 940px) {
+  .FooterMain {
+    column-gap: 42px;
+  }
+  .Flogo {
+    width: 120px;
+    height: 80px;
+  }
+
+  .Lists {
+    font-size: 13px;
+  }
+  .Heading {
+    font-size: 16px;
+  }
+}
+@media (max-width: 700px) {
+  .FooterMain {
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 36px;
+    row-gap: 42px;
+  }
+  .Flogo {
+    width: 120px;
+    height: 80px;
+  }
+  .rights {
+    font-size: 12px;
+    margin-top: 12px;
+  }
+  .Lists {
+    font-size: 12px;
+    line-height: 1;
+  }
+  .Heading {
+    font-size: 14px;
+  }
+}
+@media (max-width: 500px) {
+  .FooterMain {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .Flogo {
+    width: 100px;
+    height: 70px;
+  }
+
+  .Lists {
+    font-size: 12px;
+  }
+  .Heading {
+    font-size: 14px;
+  }
+}
